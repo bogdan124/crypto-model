@@ -1,0 +1,1 @@
+$env:OMP_NUM_THREADS='1'; $env:MKL_NUM_THREADS='1'; $env:OPENBLAS_NUM_THREADS='1'; $env:NUMEXPR_NUM_THREADS='1'; python main.py --mode portfolio-backtest --start-date 2024-01-01 --end-date 2026-01-01 --starting-capital 1000 --retrain-days 30 --retrain-workers 8 --output-dir runner/state/simulations/portfolio_replay_monthly_20240101_20260101

@@ -1,0 +1,210 @@
+{
+  "DEFAULT": {
+    "features_set": "default_KF_DD",
+    "features": [
+      "ret_1",
+      "ret_5",
+      "ret_20",
+      "vol_10",
+      "dist_ema_50",
+      "kf_rolling_dd_20",
+      "bb_percent_b",
+      "atr_norm_14",
+      "adx_14",
+      "volume_z_20"
+    ],
+    "covariance": ["diag"]
+  },
+  "ADA": {
+    "features_set": "FS4",
+    "features": [
+      "ret_1",
+      "ret_5",
+      "ret_20",
+      "vol_10",
+      "dist_ema_50",
+      "rolling_dd_20",
+      "bb_percent_b",
+      "atr_norm_14",
+      "adx_14",
+      "volume_z_20"
+    ],
+    "covariance": ["diag"]
+  },
+  "APT": {
+    "features_set": "KF_dd",
+    "features": [
+      "ret_1",
+      "ret_5",
+      "ret_20",
+      "vol_10",
+      "dist_ema_50",
+      "kf_rolling_dd_20",
+      "bb_percent_b",
+      "atr_norm_14",
+      "adx_14",
+      "volume_z_20"
+    ],
+    "covariance": ["diag"]
+  },
+  "AVAX": {
+    "features_set": "KF_dd_kf_ret_5_kf_ret_1_kf_ret_20",
+    "features": [
+      "kf_ret_1",
+      "kf_ret_5",
+      "kf_ret_20",
+      "vol_10",
+      "dist_ema_50",
+      "kf_rolling_dd_20",
+      "bb_percent_b",
+      "atr_norm_14",
+      "adx_14",
+      "volume_z_20"
+    ],
+    "covariance": ["diag"]
+  },
+  "BNB": {
+    "features_set": "KF_dd_kf_ret_5_kf_ret_1",
+    "features": [
+      "kf_ret_1",
+      "kf_ret_5",
+      "ret_20",
+      "vol_10",
+      "dist_ema_50",
+      "kf_rolling_dd_20",
+      "bb_percent_b",
+      "atr_norm_14",
+      "adx_14",
+      "volume_z_20"
+    ],
+    "covariance": ["full"]
+  },
+  "BTC": {
+    "features_set": "KF_dd_kf_ret_5_kf_ret_1_kf_ret_20",
+    "features": [
+      "kf_ret_1",
+      "kf_ret_5",
+      "kf_ret_20",
+      "vol_10",
+      "dist_ema_50",
+      "kf_rolling_dd_20",
+      "bb_percent_b",
+      "atr_norm_14",
+      "adx_14",
+      "volume_z_20"
+    ],
+    "covariance": ["full"]
+  },
+  "DOGE": {
+    "features_set": "KF_dd",
+    "features": [
+      "ret_1",
+      "ret_5",
+      "ret_20",
+      "vol_10",
+      "dist_ema_50",
+      "kf_rolling_dd_20",
+      "bb_percent_b",
+      "atr_norm_14",
+      "adx_14",
+      "volume_z_20"
+    ],
+    "covariance": ["diag"]
+  },
+  "DOT": {
+    "features_set": "KF_dd",
+    "features": [
+      "ret_1",
+      "ret_5",
+      "ret_20",
+      "vol_10",
+      "dist_ema_50",
+      "kf_rolling_dd_20",
+      "bb_percent_b",
+      "atr_norm_14",
+      "adx_14",
+      "volume_z_20"
+    ],
+    "covariance": ["diag"]
+  },
+  "ETH": {
+    "features_set": "FS4",
+    "features": [
+      "ret_1",
+      "ret_5",
+      "ret_20",
+      "vol_10",
+      "dist_ema_50",
+      "rolling_dd_20",
+      "bb_percent_b",
+      "atr_norm_14",
+      "adx_14",
+      "volume_z_20"
+    ],
+    "covariance": ["full"]
+  },
+  "FIL": {
+    "features_set": "FS4",
+    "features": [
+      "ret_1",
+      "ret_5",
+      "ret_20",
+      "vol_10",
+      "dist_ema_50",
+      "rolling_dd_20",
+      "bb_percent_b",
+      "atr_norm_14",
+      "adx_14",
+      "volume_z_20"
+    ],
+    "covariance": ["full"]
+  },
+  "LINK": {
+    "features_set": "FS4",
+    "features": [
+      "ret_1",
+      "ret_5",
+      "ret_20",
+      "vol_10",
+      "dist_ema_50",
+      "rolling_dd_20",
+      "bb_percent_b",
+      "atr_norm_14",
+      "adx_14",
+      "volume_z_20"
+    ],
+    "covariance": ["full"]
+  },
+  "SOL": {
+    "features_set": "KF_dd",
+    "features": [
+      "ret_1",
+      "ret_5",
+      "ret_20",
+      "vol_10",
+      "dist_ema_50",
+      "kf_rolling_dd_20",
+      "bb_percent_b",
+      "atr_norm_14",
+      "adx_14",
+      "volume_z_20"
+    ],
+    "covariance": ["diag"]
+  },
+  "XRP": {
+    "features_set": "KF_dd",
+    "features": [
+      "ret_1",
+      "ret_5",
+      "ret_20",
+      "vol_10",
+      "dist_ema_50",
+      "kf_rolling_dd_20",
+      "bb_percent_b",
+      "atr_norm_14",
+      "adx_14",
+      "volume_z_20"
+    ],
+    "covariance": ["diag"]
+  }
+}
